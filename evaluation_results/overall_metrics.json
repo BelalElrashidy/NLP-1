@@ -1,0 +1,23 @@
+{
+  "asr": {
+    "mean_wer": 0.15204906204906205,
+    "mean_cer": 0.1022288337096544,
+    "files_evaluated": 9
+  },
+  "summarization": {
+    "mean_semantic_sim": 0.8774622480074564,
+    "mean_rouge1": 0.35555555555555555,
+    "mean_rouge2": 0.152123,
+    "mean_rougeL": 0.27555555555555555,
+    "files_evaluated": 9
+  },
+  "rag": {
+    "mean_precision": 90.0,
+    "mean_recall": 86.67999999999999,
+    "mean_f1": 87.42,
+    "mean_topic_coverage": 86.67999999999999,
+    "fallback_rate": 0.0,
+    "mean_retrieval_count": 6.0,
+    "queries_evaluated": 5
+  }
+}

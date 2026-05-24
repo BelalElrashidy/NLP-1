@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/raw/*
+data/cache/*
+data/index/*
+!data/raw/.gitkeep
+!data/cache/.gitkeep
+!data/index/.gitkeep
+.DS_Store
+.streamlit/secrets.toml
+*.faiss
+*.parquet

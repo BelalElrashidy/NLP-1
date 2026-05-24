@@ -1,0 +1,2 @@
+mean_wer,mean_cer,mean_rouge1_f,mean_rouge2_f,mean_rougeL_f,mean_p@5,mean_r@5,mean_mrr
+0.274906204906205,0.02922288337096544,0.0,0.0,0.0,0.18000000000000005,0.9,0.44611111111111107

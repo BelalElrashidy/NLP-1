@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import ast,sys; [ast.parse\\(open\\(p\\).read\\(\\),p\\) for p in ['src/config.py','src/asr.py','src/chunker.py','src/embed.py','src/index.py','src/summarize.py','src/search.py','src/pipeline.py','app.py','eval/wer.py','eval/rouge_ar.py','eval/retrieval.py','eval/ar_text.py']]; print\\('all OK'\\)\")"
+    ]
+  }
+}

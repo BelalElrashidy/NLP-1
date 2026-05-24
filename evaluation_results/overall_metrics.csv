@@ -1,0 +1,11 @@
+mode,metric,value
+asr,mean_wer,0.11204906204906205
+asr,mean_cer,0.02922288337096544
+summarization,mean_semantic_sim,0.8859016233020358
+summarization,mean_rouge1,0.05555555555555555
+summarization,mean_rouge2,0.0
+summarization,mean_rougeL,0.05555555555555555
+rag,mean_precision,90.0
+rag,mean_recall,86.67999999999999
+rag,mean_f1,87.42
+rag,mean_topic_coverage,86.67999999999999
